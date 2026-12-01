@@ -1,7 +1,7 @@
 # FocusGuard Installation
 ## Install FocusGuard on Windows
 
-1. Open the [FocusGuard GitHub repository](https://github.com/ElemencidAurlien/FocusGuard).
+1. Open the [FocusGuard GitHub repository](https://github.com/ElemencidAurlien/FocusGuard). (You're here)
 2. Open the `release` folder and download `FocusGuard-Windows-x64.zip`. If the ZIP is attached to a GitHub Release, download it from that release page instead.
 3. In File Explorer, right-click the ZIP and choose **Extract All**.
 4. Open the extracted `FocusGuard` folder and run **FocusGuard.exe**.
