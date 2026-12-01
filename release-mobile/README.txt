@@ -1,22 +1,46 @@
-FocusGuard Android APK
-======================
+## Install FocusGuard on Android
 
-Version: 0.2.1 (version code 3)
-Package: com.focusguard.mobile
-Build type: Debug APK for sideloading/testing
-Minimum Android version: Android 8.0 (API 26)
+I. Download the APK
 
-Install:
-1. Download FocusGuard-Android-0.2.1.apk to your Android phone.
-2. Open it from Downloads or your file manager.
-3. If Android asks, allow the browser or file manager to install unknown apps.
-4. Review the app permissions and complete installation.
-5. Open FocusGuard. Follow the first-run prompts to enable notification access
-   and the FocusGuard accessibility service in Android Settings.
-6. Choose apps, start a timer, and authenticate with an enrolled device
-   biometric when ending a session early.
+On your Android phone, open the release-mobile folder on GitHub, tap FocusGuard-Android-0.2.1.apk, then choose Download.
+This APK supports Android 8.0 or newer. It’s a debug-signed test build, not a Google Play release.
 
-This is a debug-signed test build, not a Google Play release. Do not uninstall
-it before keeping any data you need; app data is stored locally on the phone.
-Android controls which enrolled biometric methods are accepted. FocusGuard
-cannot identify which fingerprint was used.
+II. Install it
+
+1. Open your phone’s Downloads app or file manager and tap the APK.
+
+2. If Android asks, open Settings from the prompt and allow your browser or file manager to Install unknown apps.
+
+3. Return to the installer and tap Install.
+
+4. Open FocusGuard when installation finishes.
+The setting is usually under Settings → Apps → Special app access → Install unknown apps. Its exact name can vary by phone.
+
+III. Allow FocusGuard’s permissions
+
+Follow the first-run instructions in FocusGuard.
+- Notifications: Allow them so the focus reminder can appear during a session.
+- Accessibility: Open Android Settings → Accessibility → Installed apps (sometimes called Downloaded apps), choose FocusGuard app blocker, and turn it on. Confirm Android’s warning, then return to FocusGuard.
+The accessibility service is needed to notice when a selected app opens and display the blocking overlay. FocusGuard uses the app’s package name locally; it does not read the screen’s contents.
+
+IV. Choose apps to block
+
+1. In FocusGuard, use the app-list search bar to find an app.
+
+2. Select the apps you want blocked.
+
+3. Choose a focus duration and start the session. The timer supports 5–180 minutes.
+
+4. Keep the accessibility service enabled. FocusGuard will show a notification reading “BE FOCUSSEDDDDDD BAKA >o< ~” while the session is active.
+When you open a selected app during the session, FocusGuard displays its overlay. Use Return to Home Screen to leave the restricted app.
+
+V. End a session early
+
+Use the end-session option in FocusGuard and follow the phone’s biometric prompt. It accepts biometric methods supported by your phone, such as fingerprint or face unlock. Android decides which enrolled biometric is accepted; FocusGuard can’t identify which fingerprint was used.
+
+
+If installation or blocking fails
+
+- If Android says App not installed, an older FocusGuard copy signed differently may be installed. Uninstalling it can erase its local settings, so do that only if you’re okay losing them.
+- If an app isn’t blocked, confirm it’s selected and the focus session is active, then check Settings → Accessibility to make sure the FocusGuard service is still on.
+- If your phone repeatedly stops FocusGuard’s service, check its battery settings and allow background activity.
