@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="FocusGuard is a Miku-themed focus app for blocking distracting websites on Windows and selected apps on Android.">
+  <title>FocusGuard — make room for your focus</title>
+  <link rel="icon" href="assets/miku-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="FocusGuard home">
+      <img src="assets/miku-logo.png" alt="" width="48" height="48">
+      <span>FocusGuard<small>MIKU FOCUS STUDIO</small></span>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#overview">About</a><a href="#apps">Apps</a><a href="#downloads">Downloads</a>
+    </nav>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+      <span aria-hidden="true" id="theme-icon">☾</span><span id="theme-label">Light mode</span>
+    </button>
+  </header>
+  <main id="main">
+    <section class="hero section-shell" id="top">
+      <div class="hero-copy glass">
+        <p class="eyebrow"><span class="pulse-dot"></span> YOUR FOCUS, YOUR RHYTHM</p>
+        <h1>Make room for<br><span>what matters.</span></h1>
+        <p class="hero-lead">Meet FocusGuard: a cozy, Miku-inspired focus companion that helps you step away from distracting websites and apps while your timer is running.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="redirect.html?target=repo">Explore FocusGuard <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#overview">See how it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-tags"><span>Timed sessions</span><span>Windows + Android</span><span>Made for focus</span></div>
+      </div>
+      <div class="hero-note glass">
+        <span class="note-mark" aria-hidden="true">♪</span>
+        <div><p class="note-label">A note from the creator</p><p class="creator-quote">“this is completely safe i have no intent to hack anyone for no reason”</p></div>
+      </div>
+      <a class="scroll-cue" href="#overview" aria-label="Scroll to overview">SCROLL TO EXPLORE <span>⌄</span></a>
+    </section>
+    <section class="section-shell section-block" id="overview">
+      <div class="section-heading"><p class="eyebrow">A LITTLE MORE SPACE TO THINK</p><h2>Focus, with a gentle nudge.</h2><p>Choose what pulls your attention away, set a timer, and let FocusGuard make it easier to stick with your plan.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card glass"><span class="feature-icon">⌛</span><h3>Sessions with a finish line</h3><p>Set a timed focus session. When the timer runs out, your session ends automatically.</p></article>
+        <article class="feature-card glass"><span class="feature-icon">✦</span><h3>Choose your distractions</h3><p>Manage your website blocklist on Windows or search and choose apps on Android.</p></article>
+        <article class="feature-card glass"><span class="feature-icon">♪</span><h3>A little Miku magic</h3><p>Cyan glass styling, supplied Miku artwork, a tiny meow-or-uwu corner, and optional desktop music.</p></article>
+      </div>
+    </section>
+    <section class="section-shell section-block" id="apps">
+      <div class="section-heading"><p class="eyebrow">TWO WAYS TO GET IN THE ZONE</p><h2>Find your focus setup.</h2></div>
+      <div class="platform-grid">
+        <article class="platform-card glass">
+          <div class="platform-top"><span class="platform-symbol">▣</span><span class="platform-kicker">DESKTOP · WINDOWS</span></div>
+          <h3>Keep distracting sites out of reach.</h3>
+          <p>The FocusGuard desktop app works with its Chrome extension to block websites during a session. It includes a dashboard, timer, blocklist, history, settings, and Chrome status.</p>
+          <ul><li>Authenticator code to end a locked session early</li><li>Chrome connection and session history</li><li>Optional low-volume YouTube music with mute</li></ul>
+          <a class="text-link" href="redirect.html?target=windows">Windows download <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="platform-card glass">
+          <div class="platform-top"><span class="platform-symbol">▯</span><span class="platform-kicker">MOBILE · ANDROID</span></div>
+          <h3>Take your focus with you.</h3>
+          <p>Choose apps from a searchable list, set a timer, and let FocusGuard show its overlay when a selected app opens during your session.</p>
+          <ul><li>5–180 minute sessions and a focus reminder</li><li>Phone-supported biometric prompt for early ending</li><li>Accessibility permission is needed to detect selected apps</li></ul>
+          <a class="text-link" href="redirect.html?target=android">Android APK download <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+    <section class="section-shell section-block trust-section">
+      <div class="trust-copy"><p class="eyebrow">CLEAR ABOUT HOW IT WORKS</p><h2>Your device.<br>Your focus data.</h2><p>FocusGuard stores blocklists and session settings locally on each device. The Chrome extension checks website hostnames and the current focus state. The Android accessibility service uses app identifiers to notice selected apps; it does not read screen contents.</p></div>
+      <div class="trust-card glass"><span class="trust-spark" aria-hidden="true">✧</span><h3>Built as a focus aid</h3><p>FocusGuard is not tamper-proof. A device owner can close the Windows app, disable the Chrome extension, turn off Android accessibility access, or uninstall the app. Windows and Android data do not currently sync.</p><a class="text-link" href="redirect.html?target=source">Read the project details <span aria-hidden="true">↗</span></a></div>
+    </section>
+    <section class="section-shell download-section" id="downloads">
+      <div class="download-panel glass">
+        <p class="eyebrow">READY WHEN YOU ARE</p><h2>Take FocusGuard for a spin.</h2>
+        <p>Visit the repository to get the latest Windows bundle, Android APK, and project files.</p>
+        <a class="button button-primary button-large" href="redirect.html?target=repo">Go to the GitHub repository <span aria-hidden="true">↗</span></a>
+        <p class="download-small">The Android APK currently available is a debug-signed test build, not a Google Play release.</p>
+      </div>
+    </section>
+  </main>
+  <button class="miku-button" id="miku-button" type="button" aria-label="Miku says uwu">uwu</button>
+  <footer class="site-footer section-shell">
+    <a class="footer-brand" href="#top">FocusGuard <span>✦</span></a><p>Find a little quiet. Keep your focus.</p>
+    <a href="https://github.com/ElemencidAurlien/FocusGuard" target="_blank" rel="noopener noreferrer">Open-source project on GitHub ↗</a>
+    <small>FocusGuard is an independent project and is not affiliated with or endorsed by Crypton Future Media.</small>
+  </footer>
+</body>
+</html>
