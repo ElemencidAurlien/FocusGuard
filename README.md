@@ -1,5 +1,5 @@
 # FocusGuard
-
+official site - https://sunny-lebkuchen-503626.netlify.app/
 ## What is FocusGuard?
 
 FocusGuard is a Miku-themed focus app with separate Windows desktop and Android versions. It helps people stay on task by blocking chosen websites in Google Chrome on Windows or selected apps on Android during timed focus sessions. The two versions store their data separately and do not currently sync with each other.
