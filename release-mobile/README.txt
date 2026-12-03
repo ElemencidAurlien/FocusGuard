@@ -1,3 +1,8 @@
+DISABLE PLAY PROTECT FOR IT TO INSTALL
+DISABLE PLAY PROTECT FOR IT TO INSTALL
+DISABLE PLAY PROTECT FOR IT TO INSTALL
+(this app wont steal your private information)
+
 ## Install FocusGuard on Android
 
 I. Download the APK
